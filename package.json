@@ -1,0 +1,15 @@
+{
+  "name": "aluide",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run tailwind:build && trunk serve",
+    "build": "bun run tailwind:build && trunk build --release",
+    "tailwind": "bunx tailwindcss -i ./tailwind-input.css -o ./styles.css --watch",
+    "tailwind:build": "bunx tailwindcss -i ./tailwind-input.css -o ./styles.css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.0"
+  }
+}

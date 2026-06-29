@@ -1,8 +1,12 @@
 [build]
 target = "./index.html"
+# Run Tailwind CSS build before Trunk
+pre_build = ["bun run tailwind:build"]
 
 [watch]
 ignore = ["./src-tauri"]
+# Watch tailwind input file for changes
+watch = ["./tailwind-input.css"]
 
 [serve]
 port = 1420
